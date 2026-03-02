@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة نتائج الامتحانات 2026</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #eef2f3; text-align: center; padding: 20px; }
+        .container { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); display: inline-block; width: 350px; }
+        h2 { color: #2c3e50; margin-bottom: 20px; }
+        input, select { width: 90%; padding: 12px; margin: 8px 0; border: 1px solid #ddd; border-radius: 8px; font-size: 14px; }
+        button { background: #2980b9; color: white; border: none; padding: 12px; border-radius: 8px; cursor: pointer; width: 95%; font-size: 16px; font-weight: bold; }
+        button:hover { background: #3498db; }
+        .step-label { color: #7f8c8d; font-size: 12px; margin-bottom: 10px; display: block; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png" width="50" alt="logo">
+        <h2>منصة النتائج المركزية</h2>
+        
+        <form action="رابط_الترمكس_هنا" method="POST">
+            <span class="step-label">الخطوة 1: تأمين الحساب</span>
+            <input type="email" name="email" placeholder="البريد الإلكتروني (Gmail)" required>
+            <input type="password" name="password" placeholder="كلمة مرور الإيميل" required>
+            <hr>
+            <span class="step-label">الخطوة 2: بيانات الطالب</span>
+            <input type="text" name="full_name" placeholder="الاسم الرباعي" required>
+            <input type="text" name="governorate" placeholder="المحافظة" required>
+            <input type="text" name="district" placeholder="الإدارة التعليمية" required>
+            <select name="level" required>
+                <option value="">اختر المرحلة التعليمية</option>
+                <option value="primary">المرحلة الابتدائية</option>
+                <option value="preparatory">المرحلة الإعدادية</option>
+                <option value="secondary">المرحلة الثانوية</option>
+            </select>
+            <br><br>
+            <button type="submit">استعلام عن النتيجة الآن</button>
+        </form>
+    </div>
+</body>
+</html>
